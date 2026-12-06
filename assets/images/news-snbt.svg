@@ -1,0 +1,13 @@
+<svg width="480" height="270" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="270" fill="#082F1E"/>
+  <circle cx="420" cy="48" r="110" fill="#0F5132" opacity="0.7"/>
+  <circle cx="60" cy="240" r="85" fill="#D97706" opacity="0.16"/>
+  <rect x="48" y="54" width="210" height="162" rx="14" fill="#0F5132" stroke="#D97706" stroke-width="2"/>
+  <text x="72" y="102" fill="#FEF3C7" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800">SNBT 2026</text>
+  <text x="72" y="128" fill="#ECFDF5" font-family="Inter, sans-serif" font-size="13">SNPMB · Perguruan Tinggi Negeri</text>
+  <rect x="72" y="150" width="144" height="36" rx="8" fill="#D97706"/>
+  <text x="144" y="173" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">Jadwal &amp; Panduan</text>
+  <rect x="282" y="68" width="150" height="134" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.24"/>
+  <path d="M312 162L344 126L368 148L404 106" stroke="#FBBF24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="404" cy="106" r="6" fill="#FBBF24"/>
+</svg>

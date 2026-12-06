@@ -1,0 +1,12 @@
+<svg width="480" height="270" viewBox="0 0 480 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="270" fill="#082F1E"/>
+  <circle cx="90" cy="60" r="100" fill="#0F5132" opacity="0.85"/>
+  <circle cx="420" cy="220" r="90" fill="#D97706" opacity="0.22"/>
+  <rect x="48" y="64" width="120" height="142" rx="14" fill="#0F5132" stroke="#D97706" stroke-width="2"/>
+  <rect x="180" y="48" width="120" height="158" rx="14" fill="#0F5132" stroke="#FBBF24" stroke-width="2"/>
+  <rect x="312" y="64" width="120" height="142" rx="14" fill="#0F5132" stroke="#D97706" stroke-width="2"/>
+  <circle cx="240" cy="112" r="24" fill="#D97706"/>
+  <path d="M230 112L237 119L252 104" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240" y="164" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700">Gelar Karya</text>
+  <text x="240" y="182" text-anchor="middle" fill="#FEF3C7" font-family="Inter, sans-serif" font-size="11">Pembelajaran Mendalam</text>
+</svg>
